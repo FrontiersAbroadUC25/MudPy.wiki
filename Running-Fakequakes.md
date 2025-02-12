@@ -11,14 +11,14 @@ init: The first time that you run this, set init to 1 - this will create the dir
 
 Once you have run this, you shall have to add your data to the right folders (there will be more folders than this, but you don't need them)
 
->-project_name/ \\
->>-data/ \\
->>>-model_info/ \\
->>>>fault_name.fault \\
->>>>mean_slip_name.slip \\
+>-project_name/ \
+>>-data/ \
+>>>-model_info/ \
+>>>>fault_name.fault \
+>>>>mean_slip_name.slip \
 
->>-structure/ \\
->>>velmod.mod \\
+>>-structure/ \
+>>>velmod.mod \
 
 
 load_distances: The next time you run it, load_distances will have to be 0. This flag will generate a file which contains the along-strike and down-dip distances of each patch from all the other patches. This takes ages, but once you've done it once, set load_distances to 1 and you never have to do it again.
