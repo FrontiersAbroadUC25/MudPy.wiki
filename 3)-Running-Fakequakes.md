@@ -27,7 +27,7 @@ load_distances: Make sure that is is 1 - I have provided you with the distance f
 
 make_ruptures: Set this to 1
 
-ncpus: This process can run in parallel - use the ncpus flag to decide how many jobs you want to run at once (don't set it too high or nothing will happen)
+ncpus: This process can run in parallel - use the ncpus flag to decide how many jobs you want to run at once (don't set it too high or nothing will happen). HOwever, if mpiexec isn't installed, you're going to have to just set this to 1 and not run in parallel
 model_name: velocity model that will be used to work out the rigidity of the crust, and therefore the magnitude of the earthquake (Mo = uAS).
 fault_name: name of the file that contains the geometry of all of the fault patches
 
