@@ -14,7 +14,7 @@ Once you have run this, you shall have to add your data to the right folders (th
 >-project_name/ 
 >>-data/ 
 >>>-model_info/ 
->>>>fault_name.fault 
+>>>>fault_name.fault  
 >>>>mean_slip_name.slip 
 
 >>-structure/ 
