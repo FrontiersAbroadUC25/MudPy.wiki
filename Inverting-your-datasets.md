@@ -1,0 +1,1 @@
+Inversion of the datasets is done using ./scripts/deficit_inversion_multi.py
