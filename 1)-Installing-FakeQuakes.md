@@ -7,4 +7,4 @@ In bash, these are done using
 export PYTHONPATH=$PYTHONPATH:/path/to/MudPy/src/python
 export MUD=/path/to/MudPy
 
-Next, we shall need to create python environments that contains the numpy and scipy modules (for FakeQuakes) and pygmo and pandas (for the subsequent inversion)
+Next, we shall need to create python environments that contains the numpy and scipy modules (for FakeQuakes) matplotlib and geopandas (for visualisation), and pygmo and pandas (for the subsequent inversion).
