@@ -13,6 +13,8 @@ Once you have run this, you shall have to add your data to the right folders (th
 
 >-project_name/ 
 >>-data/ 
+>>>-distances/  
+>>>>unzip hk.fault.dists.zip here
 >>>-model_info/ 
 >>>>fault_name.fault  
 >>>>mean_slip_name.slip 
@@ -21,7 +23,8 @@ Once you have run this, you shall have to add your data to the right folders (th
 >>>velmod.mod 
 
 
-load_distances: The next time you run it, load_distances will have to be 0. This flag will generate a file which contains the along-strike and down-dip distances of each patch from all the other patches. This takes ages, but once you've done it once, set load_distances to 1 and you never have to do it again.
+load_distances: Make sure that is is 1 - I have provided you with the distance files. If this is set to 0, then it will try and recaluclate these, but it won't do a particularly good job
+
 make_ruptures: Set this to 1
 
 ncpus: This process can run in parallel - use the ncpus flag to decide how many jobs you want to run at once (don't set it too high or nothing will happen)
